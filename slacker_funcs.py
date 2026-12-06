@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة slacker لـ APL.
 
-مكتبة slacker للغة APL.
+مكتبة slacker — مكتبة slacker للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية slacker، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -46,6 +46,7 @@ SLACKER_FUNCS = {
     "سلاكير_ابس_بيرميسيونس": "slacker.AppsPermissions",
     "سلاكير_ابس_بيرميسيونس_ريكويست": "slacker.AppsPermissions.request",
     "سلاكير_ابس_بيرميسيونس_معلومات": "slacker.AppsPermissions.info",
+    "سلاكير_ابس_ونينستال": "slacker.Apps.uninstall",
     "سلاكير_اوث": "slacker.Auth",
     "سلاكير_اوث_تيست": "slacker.Auth.test",
     "سلاكير_اوث_ريفوك": "slacker.Auth.revoke",
@@ -143,7 +144,28 @@ SLACKER_FUNCS = {
     "سلاكير_فيليس_كومينتس_يديت": "slacker.FilesComments.edit",
     "سلاكير_فيليس_معلومات": "slacker.Files.info",
     "سلاكير_فيليس_وبلود": "slacker.Files.upload",
-    "سلاكير_وتيلس_جلب_عنصر_يد_حسب_اسم": "slacker.utils.get_item_id_by_name",
+    "سلاكير_كونفيرساتيونس": "slacker.Conversations",
+    "سلاكير_كونفيرساتيونس_أغلق": "slacker.Conversations.close",
+    "سلاكير_كونفيرساتيونس_إنشاء": "slacker.Conversations.create",
+    "سلاكير_كونفيرساتيونس_اربط": "slacker.Conversations.join",
+    "سلاكير_كونفيرساتيونس_ارتشيف": "slacker.Conversations.archive",
+    "سلاكير_كونفيرساتيونس_افتح": "slacker.Conversations.open",
+    "سلاكير_كونفيرساتيونس_ريبليس": "slacker.Conversations.replies",
+    "سلاكير_كونفيرساتيونس_رينام": "slacker.Conversations.rename",
+    "سلاكير_كونفيرساتيونس_ضبط_بوربوس": "slacker.Conversations.set_purpose",
+    "سلاكير_كونفيرساتيونس_ضبط_توبيك": "slacker.Conversations.set_topic",
+    "سلاكير_كونفيرساتيونس_قائمة": "slacker.Conversations.list",
+    "سلاكير_كونفيرساتيونس_كيك": "slacker.Conversations.kick",
+    "سلاكير_كونفيرساتيونس_ليف": "slacker.Conversations.leave",
+    "سلاكير_كونفيرساتيونس_معلومات": "slacker.Conversations.info",
+    "سلاكير_كونفيرساتيونس_ميمبيرس": "slacker.Conversations.members",
+    "سلاكير_كونفيرساتيونس_هيستوري": "slacker.Conversations.history",
+    "سلاكير_كونفيرساتيونس_ونارتشيف": "slacker.Conversations.unarchive",
+    "سلاكير_كونفيرساتيونس_ينفيت": "slacker.Conversations.invite",
+    "سلاكير_ميجراتيون": "slacker.Migration",
+    "سلاكير_ميجراتيون_يكستشانج": "slacker.Migration.exchange",
+    "سلاكير_وتيليتيس_جلب_ابي_ورل": "slacker.utilities.get_api_url",
+    "سلاكير_وتيليتيس_جلب_عنصر_يد_حسب_اسم": "slacker.utilities.get_item_id_by_name",
     "سلاكير_وسير_جراوبس": "slacker.UserGroups",
     "سلاكير_وسير_جراوبس_إنشاء": "slacker.UserGroups.create",
     "سلاكير_وسير_جراوبس_حدّث": "slacker.UserGroups.update",
@@ -173,7 +195,6 @@ SLACKER_FUNCS = {
 }
 
 SLACKER_CONSTS = {
-    "سلاكير_API_BASE_URL": "slacker.API_BASE_URL",
     "سلاكير_افتراضي_WAIT": "slacker.DEFAULT_WAIT",
     "سلاكير_افتراضي_ريتريس": "slacker.DEFAULT_RETRIES",
     "سلاكير_افتراضي_مهلة": "slacker.DEFAULT_TIMEOUT",
@@ -181,12 +202,12 @@ SLACKER_CONSTS = {
     "سلاكير_بريسينك_اكتيف": "slacker.Presence.ACTIVE",
 }
 
-IMPORT_MODULES = ['slacker', 'slacker.utils']
+IMPORT_MODULES = ['slacker', 'slacker.utilities']
 IMPORT_CHECK = r"(?<![\w.])(?:slacker)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 SLACKER_HELP = [
-    "# slacker - مكتبة slacker للغة APL",
+    "# slacker - مكتبة slacker — مكتبة slacker للغة APL للغة APL",
 ]
 
 _SLACKER_TOKEN = re.compile(
