@@ -24,7 +24,7 @@ pip install slacker
 
 ## الكلمات اللي بتضيفها
 
-**167 عنصراً عربياً** (الدوال: 161، الثوابت: 6).
+**188 عنصراً عربياً** (الدوال: 183، الثوابت: 5).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -65,6 +65,7 @@ pip install slacker
 | `سلاكير_ابس_بيرميسيونس` | `slacker.AppsPermissions` | دالة |
 | `سلاكير_ابس_بيرميسيونس_ريكويست` | `slacker.AppsPermissions.request` | دالة |
 | `سلاكير_ابس_بيرميسيونس_معلومات` | `slacker.AppsPermissions.info` | دالة |
+| `سلاكير_ابس_ونينستال` | `slacker.Apps.uninstall` | دالة |
 | `سلاكير_اوث` | `slacker.Auth` | دالة |
 | `سلاكير_اوث_تيست` | `slacker.Auth.test` | دالة |
 | `سلاكير_اوث_ريفوك` | `slacker.Auth.revoke` | دالة |
@@ -162,7 +163,28 @@ pip install slacker
 | `سلاكير_فيليس_كومينتس_يديت` | `slacker.FilesComments.edit` | دالة |
 | `سلاكير_فيليس_معلومات` | `slacker.Files.info` | دالة |
 | `سلاكير_فيليس_وبلود` | `slacker.Files.upload` | دالة |
-| `سلاكير_وتيلس_جلب_عنصر_يد_حسب_اسم` | `slacker.utils.get_item_id_by_name` | دالة |
+| `سلاكير_كونفيرساتيونس` | `slacker.Conversations` | دالة |
+| `سلاكير_كونفيرساتيونس_أغلق` | `slacker.Conversations.close` | دالة |
+| `سلاكير_كونفيرساتيونس_إنشاء` | `slacker.Conversations.create` | دالة |
+| `سلاكير_كونفيرساتيونس_اربط` | `slacker.Conversations.join` | دالة |
+| `سلاكير_كونفيرساتيونس_ارتشيف` | `slacker.Conversations.archive` | دالة |
+| `سلاكير_كونفيرساتيونس_افتح` | `slacker.Conversations.open` | دالة |
+| `سلاكير_كونفيرساتيونس_ريبليس` | `slacker.Conversations.replies` | دالة |
+| `سلاكير_كونفيرساتيونس_رينام` | `slacker.Conversations.rename` | دالة |
+| `سلاكير_كونفيرساتيونس_ضبط_بوربوس` | `slacker.Conversations.set_purpose` | دالة |
+| `سلاكير_كونفيرساتيونس_ضبط_توبيك` | `slacker.Conversations.set_topic` | دالة |
+| `سلاكير_كونفيرساتيونس_قائمة` | `slacker.Conversations.list` | دالة |
+| `سلاكير_كونفيرساتيونس_كيك` | `slacker.Conversations.kick` | دالة |
+| `سلاكير_كونفيرساتيونس_ليف` | `slacker.Conversations.leave` | دالة |
+| `سلاكير_كونفيرساتيونس_معلومات` | `slacker.Conversations.info` | دالة |
+| `سلاكير_كونفيرساتيونس_ميمبيرس` | `slacker.Conversations.members` | دالة |
+| `سلاكير_كونفيرساتيونس_هيستوري` | `slacker.Conversations.history` | دالة |
+| `سلاكير_كونفيرساتيونس_ونارتشيف` | `slacker.Conversations.unarchive` | دالة |
+| `سلاكير_كونفيرساتيونس_ينفيت` | `slacker.Conversations.invite` | دالة |
+| `سلاكير_ميجراتيون` | `slacker.Migration` | دالة |
+| `سلاكير_ميجراتيون_يكستشانج` | `slacker.Migration.exchange` | دالة |
+| `سلاكير_وتيليتيس_جلب_ابي_ورل` | `slacker.utilities.get_api_url` | دالة |
+| `سلاكير_وتيليتيس_جلب_عنصر_يد_حسب_اسم` | `slacker.utilities.get_item_id_by_name` | دالة |
 | `سلاكير_وسير_جراوبس` | `slacker.UserGroups` | دالة |
 | `سلاكير_وسير_جراوبس_إنشاء` | `slacker.UserGroups.create` | دالة |
 | `سلاكير_وسير_جراوبس_حدّث` | `slacker.UserGroups.update` | دالة |
@@ -189,7 +211,6 @@ pip install slacker
 | `سلاكير_يموجي_قائمة` | `slacker.Emoji.list` | دالة |
 | `سلاكير_ينكومينج_ويبهوك` | `slacker.IncomingWebhook` | دالة |
 | `سلاكير_ينكومينج_ويبهوك_بوست` | `slacker.IncomingWebhook.post` | دالة |
-| `سلاكير_API_BASE_URL` | `slacker.API_BASE_URL` | ثابت |
 | `سلاكير_افتراضي_WAIT` | `slacker.DEFAULT_WAIT` | ثابت |
 | `سلاكير_افتراضي_ريتريس` | `slacker.DEFAULT_RETRIES` | ثابت |
 | `سلاكير_افتراضي_مهلة` | `slacker.DEFAULT_TIMEOUT` | ثابت |
