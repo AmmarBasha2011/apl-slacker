@@ -1,20 +1,20 @@
 {
-  "name": "slacker",
-  "package": "slacker",
-  "version": "1.0.0",
-  "title": "مكتبة slacker — مكتبة slacker للغة APL للغة APL",
-  "description": "مكتبة slacker للغة APL. كلمات عربية للغة APL تلف حزمة slacker.",
-  "entry": "slacker_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "slacker"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "slacker"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-slacker"
+ "name": "slacker",
+ "package": "slacker",
+ "version": "1.0.0",
+ "title": "مكتبة slacker للغة APL",
+ "description": "مكتبة slacker للغة APL. كلمات عربية للغة APL تلف حزمة slacker.",
+ "entry": "slacker_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "slacker"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "slacker"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-slacker"
 }
