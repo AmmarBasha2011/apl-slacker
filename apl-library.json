@@ -3,7 +3,7 @@
  "package": "slacker",
  "version": "1.0.0",
  "title": "مكتبة slacker للغة APL",
- "description": "مكتبة slacker للغة APL. كلمات عربية للغة APL تلف حزمة slacker.",
+ "description": "إرسال رسائل وإدارة قنوات Slack بأسماء عربية: المستخدمون والتنبيهات.",
  "entry": "slacker_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
